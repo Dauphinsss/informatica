@@ -1,5 +1,6 @@
 "use client";
 
+import { pressStart } from "@/app/fonts";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, BookOpen, FileText, Download, ChevronDown } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -33,7 +34,7 @@ export function Hero() {
             </div>
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight text-white">
+          <h1 className={`text-5xl md:text-7xl font-bold mb-6 leading-tight text-white ${pressStart.className}`}>
             <span className="block">Ingeniería Informática</span>
           </h1>
 
