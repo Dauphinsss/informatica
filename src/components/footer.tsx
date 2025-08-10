@@ -1,9 +1,9 @@
-import { BookOpen, Github, Twitter, Linkedin } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
+import { Github, Linkedin, Instagram, CodeXml } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 
 export function Footer() {
-  const currentYear = new Date().getFullYear()
+  const currentYear = new Date().getFullYear();
 
   return (
     <footer className="bg-muted/50 border-t">
@@ -13,22 +13,25 @@ export function Footer() {
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <div className="bg-background p-2 rounded-lg border">
-                <BookOpen className="w-6 h-6" />
+                <CodeXml className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="text-lg font-bold">MaterialesIT</h3>
-                <p className="text-sm text-muted-foreground">Ingeniería Informática</p>
+                <h3 className="text-lg font-bold">Informática</h3>
+                <p className="text-sm text-muted-foreground">
+                  Ingeniería Informática
+                </p>
               </div>
             </div>
             <p className="text-sm text-muted-foreground">
-              La plataforma colaborativa de recursos académicos para estudiantes y profesores de ingeniería informática.
+              La plataforma colaborativa de recursos académicos para estudiantes
+              y profesores de ingeniería informática.
             </p>
             <div className="flex gap-2">
               <Button variant="ghost" size="sm">
                 <Github className="w-4 h-4" />
               </Button>
               <Button variant="ghost" size="sm">
-                <Twitter className="w-4 h-4" />
+                <Instagram className="w-4 h-4" />
               </Button>
               <Button variant="ghost" size="sm">
                 <Linkedin className="w-4 h-4" />
@@ -41,27 +44,42 @@ export function Footer() {
             <h4 className="text-sm font-semibold">Recursos</h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="#"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Explorar Materiales
                 </a>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="#"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Categorías
                 </a>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="#"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Materiales Populares
                 </a>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="#"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Nuevos Materiales
                 </a>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="#"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Subir Material
                 </a>
               </li>
@@ -73,27 +91,42 @@ export function Footer() {
             <h4 className="text-sm font-semibold">Comunidad</h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="#"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Guías de Contribución
                 </a>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="#"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Foro de Discusión
                 </a>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="#"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Eventos
                 </a>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="#"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Blog
                 </a>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="#"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Newsletter
                 </a>
               </li>
@@ -113,7 +146,8 @@ export function Footer() {
               </Button>
             </div>
             <p className="text-xs text-muted-foreground">
-              Al suscribirte, aceptas recibir emails de MaterialesIT. Puedes cancelar en cualquier momento.
+              Al suscribirte, aceptas recibir emails de MaterialesIT. Puedes
+              cancelar en cualquier momento.
             </p>
           </div>
         </div>
@@ -122,7 +156,7 @@ export function Footer() {
         <div className="border-t mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="flex flex-col md:flex-row items-center gap-4 text-sm text-muted-foreground">
-              <p>© {currentYear} MaterialesIT. Todos los derechos reservados.</p>
+              <p>© {currentYear} Dauphinsss. Todos los derechos reservados.</p>
               <div className="flex gap-4">
                 <a href="#" className="hover:text-foreground transition-colors">
                   Términos de Uso
@@ -136,13 +170,11 @@ export function Footer() {
               </div>
             </div>
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
-              <span>Hecho con</span>
-              <span className="text-red-500">♥</span>
-              <span>para la comunidad IT</span>
+              <span>Hecho con ♥ para la carrera</span>
             </div>
           </div>
         </div>
       </div>
     </footer>
-  )
+  );
 }

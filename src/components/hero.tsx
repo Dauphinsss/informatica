@@ -2,7 +2,13 @@
 
 import { pressStart } from "@/app/fonts";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, BookOpen, FileText, Download, ChevronDown } from "lucide-react";
+import {
+  ArrowRight,
+  BookOpen,
+  FileText,
+  Download,
+  ChevronDown,
+} from "lucide-react";
 import { useEffect, useState } from "react";
 
 export function Hero() {
@@ -13,11 +19,11 @@ export function Hero() {
     setRandom(value);
   }, []);
 
-  if (random === null) return null; 
+  if (random === null) return null;
 
   return (
     <section
-      className="relative text-foreground overflow-hidden min-h-screen bg-cover bg-center"
+      className="relative text-foreground overflow-hidden h-[100dvh] bg-cover bg-center"
       style={{ backgroundImage: `url(/fondo${random}.png)` }}
     >
       <div className=" z-10 mx-auto px-6 py-20 flex flex-col justify-center items-center h-full">
@@ -34,20 +40,22 @@ export function Hero() {
             </div>
           </div>
 
-          <h1 className={`text-5xl md:text-7xl font-bold mb-6 leading-tight text-white ${pressStart.className}`}>
+          <h1
+            className={`text-3xl md:text-7xl font-bold mb-6 leading-tight text-white ${pressStart.className}`}
+          >
             <span className="block">Ingeniería Informática</span>
           </h1>
 
-          <p className="text-xl md:text-2xl text-white/70 mb-10 max-w-3xl mx-auto leading-relaxed text-center">
+          <p className="text-lg md:text-2xl text-white/70 mb-10 max-w-3xl mx-auto leading-relaxed text-center">
             Esta obra digital ha sido creada por
             <Button
               variant="link"
-              className="text-xl md:text-2xl text-rose-500 hover:underline hover:text-white/90 transition-all duration-200 animate-pulse hover:animate-none font-normal"
+              className="text-xl text-white md:text-2xl transition-all duration-200 font-normal border-white rounded-full px-4 py-2 hover:text-primary"
             >
               Marko&lt;3
             </Button>
             <br />
-            Disfrútala…
+            ¡Disfrútala!
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

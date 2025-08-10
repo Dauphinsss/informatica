@@ -2,14 +2,14 @@ import type React from "react";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "@/components/theme-provider";
+import { Providers } from "@/components/providers";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "MaterialesIT - Recursos de Ingeniería Informática",
+  title: "Informática UMSS",
   description:
-    "Plataforma colaborativa de materiales académicos para ingeniería informática",
+    "Plataforma colaborativa de materiales académicos para ingeniería informática de la Universidad Mayor de San Simón (UMSS)",
 };
 
 export default function RootLayout({
@@ -20,14 +20,9 @@ export default function RootLayout({
   return (
     <html lang="es" suppressHydrationWarning>
       <body className={`${inter.className} `}>
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
+        <Providers>
           <main className="flex-1">{children}</main>
-        </ThemeProvider>
+        </Providers>
       </body>
     </html>
   );

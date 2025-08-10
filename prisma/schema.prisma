@@ -1,0 +1,42 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Usuario {
+  id        String     @id @default(cuid())
+  name      String
+  email     String   @unique
+  username String?   @unique
+  isAdmin   Boolean  @default(false)
+  image     String?
+  createdAt DateTime @default(now())
+}
+
+model Materia {
+  id          Int     @id @default(autoincrement())
+  name        String
+  description String?
+  nivel       Nivel
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+enum Nivel {
+  A 
+  B
+  C
+  D
+  E 
+  F
+  G
+  H
+  I
+}

@@ -32,11 +32,11 @@ export function ThemeToggle() {
   }
 
   return (
-    <Button variant="ghost" size="sm" onClick={toggleTheme} className="w-9 h-9">
+    <Button variant="outline" size="sm" onClick={toggleTheme} className="w-9 h-9">
       {resolvedTheme === "dark" ? (
         <Sun className="h-[1.2rem] w-[1.2rem] transition-all" />
       ) : (
-        <Moon className="h-[1.2rem] w-[1.2rem] transition-all" />
+        <Moon className="h-[1.2rem] w-[1.2rem] transition-all " />
       )}
       <span className="sr-only">Toggle theme</span>
     </Button>
